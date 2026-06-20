@@ -4,13 +4,15 @@ A modern, responsive NGO website built using **React.js**, **Vite**, and **Tailw
 
 ---
 
+## 🚀 Live Demo
+
+🔗 **Website:** https://nayepankh-foundation-three.vercel.app/
+
+---
+
 ## 📂 GitHub Repository
 
-Add your GitHub repository link here.
-
-Example:
-
-https://github.com/laharika2106/nayepankh-foundation
+🔗 https://github.com/laharika2106/nayepankh-foundation
 
 ---
 
@@ -129,6 +131,7 @@ Through this project, I gained hands-on experience with:
 - Implementing animations with AOS
 - Managing project structure in React
 - Using Git and GitHub for version control
+- Deploying React applications with Vercel
 - Developing a modern, user-friendly interface
 
 ---
