@@ -1,16 +1,150 @@
-# React + Vite
+# 🌟 NayePankh Foundation Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive NGO website built using **React.js**, **Vite**, and **Tailwind CSS**. The website highlights the mission, programs, impact, volunteer opportunities, and contact information of the NayePankh Foundation.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📂 GitHub Repository
 
-## React Compiler
+Add your GitHub repository link here.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Example:
 
-## Expanding the ESLint configuration
+https://github.com/laharika2106/nayepankh-foundation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ✨ Features
+
+- ✅ Responsive Design
+- ✅ Modern Hero Section
+- ✅ Sticky Navigation Bar
+- ✅ About Section
+- ✅ Mission Section
+- ✅ Programs Section
+- ✅ Impact Statistics
+- ✅ Volunteer Registration Form
+- ✅ Contact Section
+- ✅ Google Maps Integration
+- ✅ Footer
+- ✅ Scroll Animations using AOS
+- ✅ Back to Top Button
+- ✅ Mobile Friendly
+
+---
+
+## 🛠️ Tech Stack
+
+- React.js
+- Vite
+- Tailwind CSS
+- React Icons
+- AOS (Animate On Scroll)
+
+---
+
+## 📁 Project Structure
+
+```text
+nayepankh-foundation
+│
+├── public
+├── src
+│   ├── assets
+│   ├── components
+│   │   ├── Navbar.jsx
+│   │   ├── Hero.jsx
+│   │   ├── About.jsx
+│   │   ├── Mission.jsx
+│   │   ├── Programs.jsx
+│   │   ├── Impact.jsx
+│   │   ├── Volunteer.jsx
+│   │   ├── Contact.jsx
+│   │   ├── Footer.jsx
+│   │   └── BackToTop.jsx
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── package.json
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+### Clone the repository
+
+```bash
+git clone https://github.com/yourusername/nayepankh-foundation.git
+```
+
+### Navigate to the project
+
+```bash
+cd nayepankh-foundation
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the development server
+
+```bash
+npm run dev
+```
+
+Open your browser and visit:
+
+```text
+http://localhost:5173
+```
+
+---
+
+## 🎯 Future Enhancements
+
+- Dark Mode
+- FAQ Section
+- Testimonials
+- Newsletter Subscription
+- Animated Counter
+- Event Gallery
+- Donation Integration
+- Admin Dashboard
+
+---
+
+## 📚 What I Learned
+
+Through this project, I gained hands-on experience with:
+
+- Building reusable React components
+- Creating responsive layouts using Tailwind CSS
+- Implementing animations with AOS
+- Managing project structure in React
+- Using Git and GitHub for version control
+- Developing a modern, user-friendly interface
+
+---
+
+## 👩‍💻 Author
+
+**Rayudu Laharika**
+
+📧 Email:  
+rayudulaharika@gmail.com
+
+🐙 GitHub:  
+https://github.com/laharika2106
+
+---
+
+## 📄 License
+
+This project was developed for learning purposes and internship submission.
